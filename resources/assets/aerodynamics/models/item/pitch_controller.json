@@ -1,0 +1,279 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "neoforge:composite",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    }
+  },
+  "textures": {
+    "particle": "create:block/brass_casing"
+  },
+  "children": {
+    "case": {
+      "parent": "aerodynamics:block/pitch_controller"
+    },
+    "shaft": {
+      "parent": "aerodynamics:block/pitch_controller_shaft"
+    },
+    "rods": {
+      "parent": "aerodynamics:block/pitch_controller_rods"
+    },
+    "flywheel": {
+      "parent": "aerodynamics:block/pitch_controller_flywheel",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.81,
+          0.81,
+          0.81
+        ],
+        "rotation": {
+          "y": 0
+        }
+      }
+    },
+    "upper_small": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0,
+          0.278,
+          0
+        ],
+        "scale": [
+          0.22,
+          0.22,
+          0.22
+        ],
+        "rotation": {
+          "y": 0
+        }
+      }
+    },
+    "upper_large": {
+      "parent": "create:block/large_cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0,
+          0.16875,
+          0
+        ],
+        "scale": [
+          0.29,
+          0.29,
+          0.29
+        ],
+        "rotation": {
+          "y": 0
+        }
+      }
+    },
+    "lower_large": {
+      "parent": "create:block/large_cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0,
+          -0.16875,
+          0
+        ],
+        "scale": [
+          0.29,
+          0.29,
+          0.29
+        ],
+        "rotation": {
+          "y": 0
+        }
+      }
+    },
+    "lower_small": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0,
+          -0.278,
+          0
+        ],
+        "scale": [
+          0.22,
+          0.22,
+          0.22
+        ],
+        "rotation": {
+          "y": 0
+        }
+      }
+    },
+    "upper_nw": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          -0.225,
+          0.16875,
+          -0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    },
+    "upper_ne": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0.225,
+          0.16875,
+          -0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    },
+    "upper_sw": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          -0.225,
+          0.16875,
+          0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    },
+    "upper_se": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0.225,
+          0.16875,
+          0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    },
+    "lower_nw": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          -0.225,
+          -0.16875,
+          -0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    },
+    "lower_ne": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0.225,
+          -0.16875,
+          -0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    },
+    "lower_sw": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          -0.225,
+          -0.16875,
+          0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    },
+    "lower_se": {
+      "parent": "create:block/cogwheel_shaftless",
+      "transform": {
+        "origin": "center",
+        "translation": [
+          0.225,
+          -0.16875,
+          0.225
+        ],
+        "scale": [
+          0.155,
+          0.155,
+          0.155
+        ],
+        "rotation": {
+          "y": 22.5
+        }
+      }
+    }
+  }
+}

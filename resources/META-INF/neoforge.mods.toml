@@ -1,0 +1,46 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MPL-2.0 AND LicenseRef-ARR-Assets"
+
+[[mods]]
+modId = "aerodynamics"
+version = "1.0.0-beta"
+displayName = "create_aerosim"
+authors = "Aerodynamics Team"
+description = '''
+Build aircraft whose shape, wings and propellers affect how they fly in Create: Aeronautics.
+Fit aerodynamic skins to assembled ships, plan wing sections and control collective pitch.
+Choose Simple or Simulation flight and retain native propulsion or enable aerodynamic rotor loads.
+Engineer goggles show skins, shocks and flight diagnostics. Rotor audio and sonic booms follow flight conditions.
+'''
+
+[[mixins]]
+config = "aerodynamics.mixins.json"
+
+[[dependencies.aerodynamics]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aerodynamics]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aerodynamics]]
+modId = "sable"
+type = "required"
+versionRange = "[2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.aerodynamics]]
+modId = "create"
+type = "required"
+versionRange = "[6.0,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,14 @@
+newmtl face
+Ka 0 0 0
+Kd 1 1 1
+map_Kd #brass
+
+newmtl graduation
+Ka 0.6 0.6 0.6
+Kd 1 1 1
+map_Kd #brass
+
+newmtl heel
+Ka 1 1 1
+Kd 1 1 1
+map_Kd #brass

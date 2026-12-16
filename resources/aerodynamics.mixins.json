@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "aerocore.mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SableLiftMixin",
+    "BodyConstraintMixin",
+    "BodyConstraintRemovalMixin",
+    "ManagedBodyForceMixin",
+    "NativePropellerActorMixin",
+    "NativePropellerLifecycleMixin",    "NativePropellerQueueMixin",
+    "PitchBearingIdentityMixin", "RotorSkinPitchMixin", "WingPlannerRotorPitchMixin",
+    "GenericConstraintMixin",
+    "SynaxisFlapMixin",
+    "FccContraptionFlapMixin",
+    "FccIntegratedSailMixin",    "ControllerFacingRefitMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "NativePropellerSoundMixin",
+    "RotorBearingSoundMixin"
+  ]
+}

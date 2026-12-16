@@ -1,0 +1,36 @@
+LicenseRef-ARR-Assets
+
+Copyright (c) the create_aerosim asset rights holders. All rights reserved.
+
+This notice applies to the following paths relative to the source archive root:
+
+* resources/assets/aerodynamics/blockstates/
+* resources/assets/aerodynamics/lang/
+* resources/assets/aerodynamics/models/
+* resources/assets/aerodynamics/renderer/
+* resources/assets/aerodynamics/sounds/
+* resources/assets/aerodynamics/textures/
+* resources/assets/aerodynamics/audio-credits.json
+* resources/assets/aerodynamics/sounds.json
+* resources/data/aerodynamics/
+* resources/assets/aeronautics/sounds.json
+* resources/data/minecraft/tags/block/mineable/pickaxe.json
+* model-source/controller.bbmodel
+* model-source/controller.png
+* model-source/controller_rebuilt.json
+* model-source/standby.animation.json
+
+The same resource paths in the executable JAR omit the resources/ prefix.
+The listed files in the aeronautics and minecraft namespaces are project-authored
+compatibility definitions. The project's source code is covered by MPL 2.0,
+including the shaders in resources/assets/aerodynamics/shaders/ and the Python
+asset generation scripts in model-source/ and audio-source/.
+
+You may download and install an official create_aerosim distribution and use the
+assets in the mod as distributed. Further reproduction, redistribution,
+modification or use of the assets requires permission from the relevant
+rights holders, except where applicable law permits it. Inclusion of the assets
+in the accompanying source archive grants no additional asset rights.
+
+Names and references belonging to other projects convey no rights in those
+projects. See DEPENDENCIES.md for information about external dependencies.

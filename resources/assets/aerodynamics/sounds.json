@@ -1,0 +1,150 @@
+{
+  "sonic_boom_close": {
+    "subtitle": "aerodynamics.subtitle.sonic_boom_close",
+    "sounds": [
+      {
+        "name": "aerodynamics:sonic_boom_close",
+        "stream": false,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "sonic_boom_distant": {
+    "subtitle": "aerodynamics.subtitle.sonic_boom_distant",
+    "sounds": [
+      {
+        "name": "aerodynamics:sonic_boom_distant",
+        "stream": false,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "boundary_airflow": {
+    "subtitle": "aerodynamics.subtitle.boundary_airflow",
+    "sounds": [
+      {
+        "name": "aerodynamics:boundary_airflow",
+        "stream": false,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "propeller_recording": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:propeller_recording",
+        "stream": false,
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "rotor_cruise": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_cruise",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_idle": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_idle",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_128": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_128",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_16": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_16",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_256": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_256",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_32": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_32",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_4": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_4",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_512": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_512",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_64": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_64",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_pass_8": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_pass_8",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_takeoff": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_takeoff",
+        "stream": false
+      }
+    ]
+  },
+  "rotor_wash": {
+    "subtitle": "aerodynamics.subtitle.propeller_recording",
+    "sounds": [
+      {
+        "name": "aerodynamics:rotor_wash",
+        "stream": false
+      }
+    ]
+  }
+}

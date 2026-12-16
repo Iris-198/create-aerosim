@@ -1,0 +1,14 @@
+{
+  "gui_light": "front",
+  "render_type": "minecraft:translucent",
+  "textures": { "particle": "#icon", "icon": "aerodynamics:item/aero_goggles" },
+  "elements": [
+    {
+      "from": [0, 0, 7.9], "to": [16, 16, 8], "shade": false,
+      "faces": {
+        "north": { "texture": "#icon", "uv": [0, 0, 16, 16] },
+        "south": { "texture": "#icon", "uv": [0, 0, 16, 16] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "aerodynamics:item/aero_goggles_3d",
+  "loader": "aerodynamics:visor",
+  "render_type": "minecraft:translucent",
+  "ambientocclusion": false,
+  "textures": {
+    "visor": "aerodynamics:item/aero_goggles_model_bound",
+    "particle": "aerodynamics:item/aero_goggles_bound"
+  }
+}

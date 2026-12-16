@@ -1,0 +1,23 @@
+{
+  "item.aerodynamics.aero_goggles": "气动工程师眼镜",
+  "block.aerodynamics.aero_controller": "空气动力学控制器",
+  "item.aerodynamics.aero_controller": "空气动力学控制器",
+  "tooltip.aerodynamics.aero_controller": "右键拟合并启用，潜行右键关闭",
+  "aerodynamics.hud.lift": "升力",
+  "aerodynamics.hud.drag": "阻力",
+  "aerodynamics.hud.ld": "升阻比",
+  "aerodynamics.hud.blunt": "钝度",
+  "aerodynamics.hud.margin": "静稳定裕度",
+  "aerodynamics.hud.stale": "蒙皮已失效 —— 右键控制器重新拟合",
+  "item.aerodynamics.wing_planner": "翼面规划工具",
+  "key.aerodynamics.wing_planner": "打开翼面规划工具",
+  "key.categories.aerodynamics": "空气动力学",
+  "key.aerodynamics.toggle_visor": "切换气动工程师眼镜",
+  "aerodynamics.visor.enabled": "气动眼镜已开启",
+  "aerodynamics.visor.disabled": "气动眼镜已关闭",
+  "aerodynamics.subtitle.sonic_boom_close": "近处音爆",
+  "aerodynamics.subtitle.sonic_boom_distant": "远处音爆",
+  "aerodynamics.subtitle.boundary_airflow": "机身气流",
+  "aerodynamics.subtitle.propeller_recording": "螺旋桨",
+  "block.aerodynamics.pitch_controller": "桨距控制器"
+}

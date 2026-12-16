@@ -1,0 +1,120 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "create:block/brass_casing",
+    "body": "create:block/brass_casing",
+    "gold": "create:block/brass_block",
+    "mechanism": "create:block/brass_gearbox"
+  },
+  "elements": [
+    {
+      "name": "oscillating link",
+      "from": [
+        7.25,
+        7.65,
+        7.3
+      ],
+      "to": [
+        8.75,
+        8.35,
+        12.65
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gold"
+        },
+        "south": {
+          "texture": "#gold"
+        },
+        "east": {
+          "texture": "#gold"
+        },
+        "west": {
+          "texture": "#gold"
+        },
+        "up": {
+          "texture": "#body"
+        },
+        "down": {
+          "texture": "#body"
+        }
+      }
+    },
+    {
+      "name": "pivot bearing",
+      "from": [
+        6.9,
+        7.5,
+        6.9
+      ],
+      "to": [
+        9.1,
+        8.5,
+        9.1
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "texture": "#body"
+        },
+        "south": {
+          "texture": "#body"
+        },
+        "east": {
+          "texture": "#body"
+        },
+        "west": {
+          "texture": "#body"
+        },
+        "up": {
+          "texture": "#gold"
+        },
+        "down": {
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "name": "eccentric pin",
+      "from": [
+        7.65,
+        7.05,
+        11.75
+      ],
+      "to": [
+        8.35,
+        8.95,
+        12.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gold"
+        },
+        "south": {
+          "texture": "#gold"
+        },
+        "east": {
+          "texture": "#gold"
+        },
+        "west": {
+          "texture": "#gold"
+        },
+        "up": {
+          "texture": "#mechanism"
+        },
+        "down": {
+          "texture": "#mechanism"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"速度0待机动画": {
+			"loop": true,
+			"animation_length": 2.5,
+			"bones": {
+				"飞机": {
+					"rotation": {
+						"0.0": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						},
+						"0.625": {
+							"vector": [
+								-1.25,
+								0,
+								0
+							],
+							"easing": "easeInOutSine"
+						},
+						"1.25": {
+							"vector": [
+								0,
+								0,
+								0
+							],
+							"easing": "easeInOutSine"
+						},
+						"1.875": {
+							"vector": [
+								1.25,
+								0,
+								0
+							],
+							"easing": "easeInOutSine"
+						},
+						"2.5": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						}
+					},
+					"position": {
+						"0.0": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						},
+						"2.5": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						}
+					}
+				}
+			}
+		},
+		"放置动画": {
+			"animation_length": 2,
+			"bones": {
+				"飞机": {
+					"rotation": {
+						"0.0": {
+							"post": {
+								"vector": [
+									14.9983,
+									0.0814,
+									-0.0385
+								]
+							},
+							"lerp_mode": "catmullrom"
+						},
+						"0.25": {
+							"vector": [
+								11.2483,
+								0.0782,
+								2.4566
+							],
+							"easing": "step"
+						},
+						"0.75": {
+							"vector": [
+								8.034,
+								0.0755,
+								-3.2619
+							],
+							"easing": "easeInSine"
+						},
+						"1.25": {
+							"vector": [
+								4.8197,
+								0.0727,
+								3.0196
+							],
+							"easing": "easeInSine"
+						},
+						"1.75": {
+							"vector": [
+								1.6054,
+								0.07,
+								-1.5323
+							],
+							"easing": "easeInSine"
+						},
+						"2.0": {
+							"vector": [
+								-0.0017,
+								0.0686,
+								-0.0582
+							]
+						}
+					},
+					"position": {
+						"0.0": {
+							"vector": [
+								0,
+								-7,
+								0
+							]
+						},
+						"2.0": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						}
+					}
+				}
+			}
+		},
+		"风扇启动": {
+			"loop": true,
+			"animation_length": 0.25,
+			"bones": {
+				"风扇": {
+					"rotation": {
+						"0.0": {
+							"vector": [
+								-28.4813,
+								-9.8463,
+								-17.4953
+							]
+						},
+						"0.25": {
+							"vector": [
+								0,
+								0,
+								-275
+							]
+						}
+					}
+				}
+			}
+		},
+		"飞机静置支架": {
+			"loop": true,
+			"animation_length": 1.0,
+			"bones": {
+				"黄铜底座": {
+					"rotation": {
+						"0.0": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						},
+						"1.0": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						}
+					},
+					"position": {
+						"0.0": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						},
+						"1.0": {
+							"vector": [
+								0,
+								0,
+								0
+							]
+						}
+					}
+				}
+			}
+		}
+	}
+}

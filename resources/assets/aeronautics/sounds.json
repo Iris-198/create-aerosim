@@ -1,0 +1,20 @@
+{
+  "block.propeller_bearing.large_loop": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "aerodynamics:propeller_recording",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "block.propeller_bearing.small_loop": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "aerodynamics:propeller_recording",
+        "attenuation_distance": 128
+      }
+    ]
+  }
+}

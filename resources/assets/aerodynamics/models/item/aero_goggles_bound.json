@@ -1,0 +1,7 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": { "parent": "aerodynamics:item/aero_goggles_3d_bound" },
+  "perspectives": { "gui": { "parent": "aerodynamics:item/aero_goggles_icon_bound" } },
+  "textures": { "particle": "aerodynamics:item/aero_goggles_bound" }
+}

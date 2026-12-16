@@ -1,0 +1,9 @@
+create_aerosim 1.0.0-beta
+MPL-2.0 AND LicenseRef-ARR-Assets
+
+The project's executable code is made available in source form under the
+Mozilla Public License 2.0. Obtain create_aerosim-1.0.0-beta-sources.zip from
+the same release entry as create_aerosim-1.0.0-beta.jar. The source archive
+contains the complete corresponding code and the build and verification tools.
+See LICENSE for the MPL terms and ASSETS-LICENSE for the separate game asset
+terms. DEPENDENCIES.md identifies the independently obtained dependencies.

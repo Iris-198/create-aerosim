@@ -1,0 +1,5 @@
+{
+  "parent": "aerodynamics:item/aero_goggles_icon",
+  "render_type": "minecraft:translucent",
+  "textures": { "icon": "aerodynamics:item/aero_goggles_bound" }
+}

@@ -1,0 +1,23 @@
+{
+  "license": "LicenseRef-ARR-Assets",
+  "generator": "audio-source/build_release_audio.py",
+  "recordings": [],
+  "generated": [
+    "boundary_airflow.ogg",
+    "propeller_recording.ogg",
+    "rotor_cruise.ogg",
+    "rotor_idle.ogg",
+    "rotor_pass_128.ogg",
+    "rotor_pass_16.ogg",
+    "rotor_pass_256.ogg",
+    "rotor_pass_32.ogg",
+    "rotor_pass_4.ogg",
+    "rotor_pass_512.ogg",
+    "rotor_pass_64.ogg",
+    "rotor_pass_8.ogg",
+    "rotor_takeoff.ogg",
+    "rotor_wash.ogg",
+    "sonic_boom_close.ogg",
+    "sonic_boom_distant.ogg"
+  ]
+}

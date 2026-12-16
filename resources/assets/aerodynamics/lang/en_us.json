@@ -1,0 +1,23 @@
+{
+  "item.aerodynamics.aero_goggles": "Aerodynamics Engineer Goggles",
+  "block.aerodynamics.aero_controller": "Aerodynamic Controller",
+  "item.aerodynamics.aero_controller": "Aerodynamic Controller",
+  "tooltip.aerodynamics.aero_controller": "Right-click to fit and activate. Sneak + right-click to disable.",
+  "aerodynamics.hud.lift": "Lift",
+  "aerodynamics.hud.drag": "Drag",
+  "aerodynamics.hud.ld": "L/D",
+  "aerodynamics.hud.blunt": "Bluntness",
+  "aerodynamics.hud.margin": "Static margin",
+  "aerodynamics.hud.stale": "Skin invalid - right-click the controller to refit",
+  "item.aerodynamics.wing_planner": "Wing Planner",
+  "key.aerodynamics.wing_planner": "Open Wing Planner",
+  "key.categories.aerodynamics": "Aerodynamics",
+  "key.aerodynamics.toggle_visor": "Toggle engineer goggles",
+  "aerodynamics.visor.enabled": "Engineer goggles on",
+  "aerodynamics.visor.disabled": "Engineer goggles off",
+  "aerodynamics.subtitle.sonic_boom_close": "Sonic boom nearby",
+  "aerodynamics.subtitle.sonic_boom_distant": "Distant sonic boom",
+  "aerodynamics.subtitle.boundary_airflow": "Airflow over hull",
+  "aerodynamics.subtitle.propeller_recording": "Propeller",
+  "block.aerodynamics.pitch_controller": "Pitch Controller"
+}

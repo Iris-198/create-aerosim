@@ -1,0 +1,115 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "create:block/brass_casing",
+    "brass": "create:block/brass_block",
+    "drive": "create:block/industrial_iron_block"
+  },
+  "elements": [
+    {
+      "from": [
+        7.22,
+        0.6,
+        7.22
+      ],
+      "to": [
+        8.78,
+        13.5,
+        8.78
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "from": [
+        7.45,
+        0.59,
+        7.45
+      ],
+      "to": [
+        8.55,
+        13.49,
+        8.55
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      },
+      "rotation": {
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "angle": 45
+      }
+    },
+    {
+      "from": [
+        7.08,
+        0.5,
+        7.08
+      ],
+      "to": [
+        8.92,
+        1.15,
+        8.92
+      ],
+      "faces": {
+        "north": {
+          "texture": "#drive"
+        },
+        "south": {
+          "texture": "#drive"
+        },
+        "east": {
+          "texture": "#drive"
+        },
+        "west": {
+          "texture": "#drive"
+        },
+        "up": {
+          "texture": "#drive"
+        },
+        "down": {
+          "texture": "#drive"
+        }
+      }
+    }
+  ]
+}

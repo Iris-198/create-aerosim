@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "aerodynamics:block/aero_controller" },
+    "facing=east":  { "model": "aerodynamics:block/aero_controller" },
+    "facing=south": { "model": "aerodynamics:block/aero_controller" },
+    "facing=west":  { "model": "aerodynamics:block/aero_controller" }
+  }
+}
